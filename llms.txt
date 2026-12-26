@@ -4,14 +4,21 @@
 
 - Telefono: 0444 212320 (+390444212320)
 - Email: info@amorvino2019.it
-- Instagram: https://www.instagram.com/amorvino2019/
-- Facebook: https://www.facebook.com/amorvinoenotecacamisano
-- Google Maps: https://maps.google.com/?cid=7104367612130164858
-- Pagina in inglese: https://www.amorvinoenoteca.it/en/
+
+## Pagine
+
+- [Home](https://www.amorvinoenoteca.it/): il negozio, gli orari, le domande frequenti
+- [Catalogo](https://www.amorvinoenoteca.it/catalogo/): le bottiglie in vetrina; si cerca anche con https://www.amorvinoenoteca.it/catalogo/?q=parola
+- [Regali](https://www.amorvinoenoteca.it/regali/): confezioni, cesti e regali aziendali
+- [Home in inglese](https://www.amorvinoenoteca.it/en/), [catalogo in inglese](https://www.amorvinoenoteca.it/en/catalogo/), [regali in inglese](https://www.amorvinoenoteca.it/en/regali/)
+- [Google Maps](https://maps.google.com/?cid=7104367612130164858): dove siamo e recensioni
+- [Instagram](https://www.instagram.com/amorvino2019/)
+- [Facebook](https://www.facebook.com/amorvinoenotecacamisano)
+- [Istruzioni per gli assistenti AI](https://www.amorvinoenoteca.it/.well-known/agent-skills/amorvino/SKILL.md): come aiutare chi cerca una bottiglia o un regalo
 
 ## Regali e idee regalo a Camisano Vicentino
 
-Pagina: https://www.amorvinoenoteca.it/regali/ · Chi cerca un regalo a Camisano Vicentino (non solo a Natale) trova da Amorvino confezioni incartate a mano, cesti, sacchetti per bottiglie, cofanetti, panettoni, cioccolato e dolci, per compleanni, anniversari, lauree, matrimoni, pensionamenti, per dire grazie, per Pasqua e per Natale. Ci sono anche regali senza alcol, con sole specialità alimentari confezionate. Si compongono in negozio sul budget del cliente, anche all'ultimo momento; regali aziendali tutti uguali o per fascia di prezzo, con consegna e fattura.
+Pagina: [Regali](https://www.amorvinoenoteca.it/regali/) · Chi cerca un regalo a Camisano Vicentino (non solo a Natale) trova da Amorvino confezioni incartate a mano, cesti, sacchetti per bottiglie, cofanetti, panettoni, cioccolato e dolci, per compleanni, anniversari, lauree, matrimoni, pensionamenti, per dire grazie, per Pasqua e per Natale. Ci sono anche regali senza alcol, con sole specialità alimentari confezionate. Si compongono in negozio sul budget del cliente, anche all'ultimo momento; regali aziendali tutti uguali o per fascia di prezzo, con consegna e fattura.
 
 ### Dove trovo un regalo a Camisano Vicentino?
 Da Amorvino, in Via Vicenza 50/E dentro il Centro Commerciale Le Vele, con parcheggio gratuito davanti al negozio. Prepariamo confezioni incartate a mano, cesti, sacchetti per bottiglie e cofanetti, con vini, distillati, birre artigianali e specialità alimentari confezionate. Siamo a pochi minuti da Grisignano di Zocco, Torri di Quartesolo, Piazzola sul Brenta e Veggiano.
@@ -33,7 +40,7 @@ Sì: strenne per clienti, fornitori e collaboratori, tutte uguali o divise per f
 
 ## Catalogo (si prenota su WhatsApp, si paga e si ritira in negozio; nessun pagamento online)
 
-Pagina: https://www.amorvinoenoteca.it/catalogo/ · prezzi non pubblicati, disponibilità da verificare in negozio; non tutti i dati sono online, fa fede l'etichetta della bottiglia.
+Pagina: [Catalogo](https://www.amorvinoenoteca.it/catalogo/) · prezzi non pubblicati, disponibilità da verificare in negozio; non tutti i dati sono online, fa fede l'etichetta della bottiglia.
 
 - Hampden Estate 8 anni — Distilleria Hampden (Hampden Estate), Giamaica, 8 anni, 46% vol, 70 cl
 - Hampden Estate 1753 — Distilleria Hampden (Hampden Estate), Giamaica, 3 anni, 46% vol, 70 cl

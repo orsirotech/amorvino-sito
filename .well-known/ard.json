@@ -1,0 +1,21 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Amorvino Enoteca e vendita vino"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:amorvinoenoteca.it:amorvino:skill",
+      "displayName": "Amorvino, enoteca a Camisano Vicentino",
+      "type": "application/agent-skills+md",
+      "url": "https://www.amorvinoenoteca.it/.well-known/agent-skills/amorvino/SKILL.md",
+      "description": "Istruzioni per aiutare un adulto a trovare una bottiglia o un regalo da Amorvino, a Camisano Vicentino (Vicenza), e a contattare il negozio.",
+      "representativeQueries": [
+        "Dove trovo un regalo a Camisano Vicentino?",
+        "Enoteca vicino a Vicenza con rum da collezione",
+        "Chi prepara cesti e regali aziendali tra Vicenza e Padova?",
+        "Wine shop near Vicenza with a large spirits selection"
+      ]
+    }
+  ]
+}
